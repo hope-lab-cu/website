@@ -139,7 +139,7 @@
     /* Unified, refined PI profile card */
     .people-pi-section .pi-profile-card {
       display: grid;
-      grid-template-columns: 205px minmax(0, 1fr);
+      grid-template-columns: 190px minmax(0, 1fr);
       align-items: start;
       gap: 26px 30px;
       padding: 28px;
@@ -154,23 +154,28 @@
       position: relative;
       isolation: isolate;
       align-self: start;
-      width: 100%;
-      height: 166px;
-      min-height: 166px;
-      max-height: 166px;
-      margin: 0;
+      width: 174px;
+      height: 108px;
+      min-height: 108px;
+      max-height: 108px;
+      margin: 5px auto 0;
       overflow: hidden;
-      border: 1px solid rgba(218, 195, 137, .72);
-      border-radius: 17px;
-      background: radial-gradient(circle at 50% 42%, rgba(128, 208, 181, .20) 0 24%, transparent 25%), linear-gradient(145deg, #002f32 0%, #07594f 62%, #398b78 100%);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 8px 22px rgba(0, 54, 48, .12);
+      border: 1px solid rgba(21, 93, 104, .48);
+      border-radius: 15px;
+      background: linear-gradient(120deg, #03475f 0%, #006b88 54%, #20a8c7 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.14), 0 6px 17px rgba(7, 55, 65, .14);
+    }
+    .people-pi-section .pi-profile-mark::before,
+    .people-pi-section .pi-profile-mark::after {
+      content: none !important;
+      display: none !important;
     }
     .people-pi-section .pi-profile-mark strong {
       position: relative;
       z-index: 1;
-      margin: 25px 0 8px;
-      color: #fffaf0;
-      font-size: 3.15rem;
+      margin: 12px 0 4px;
+      color: #ffffff;
+      font-size: 2.45rem;
       font-weight: 500;
       letter-spacing: .035em;
       line-height: .95;
@@ -178,7 +183,7 @@
     .people-pi-section .pi-profile-mark small {
       position: relative;
       z-index: 1;
-      color: #e7d7a9;
+      color: #d9f0f2;
       font-size: .62rem;
       font-weight: 700;
       letter-spacing: .13em;
@@ -302,7 +307,60 @@
       }
     }
 
-  </style>
+  
+
+    /* Improve text contrast in key profile and opportunity descriptions; retain existing type sizes. */
+    .people-pi-section .pi-profile-content > p:not(.pi-role) {
+      color: #344b53;
+    }
+    .alumni-section .alumni-grid .alumni-card p {
+      color: #40565e;
+    }
+    .opportunities-section .opportunities-inner > div > p:not(.eyebrow) {
+      color: #344b53;
+    }
+
+    /* Keep the alumni information date subtle and aligned with each name. */
+    .alumni-section .alumni-name-line {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 12px;
+      width: 100%;
+      flex-wrap: wrap;
+    }
+    .alumni-section .alumni-name-line h3 {
+      min-width: 0;
+    }
+    .alumni-section .alumni-status-year {
+      flex: 0 0 auto;
+      display: inline-block;
+      padding: .18rem .48rem;
+      border: 1px solid #d9e6e9;
+      border-radius: 999px;
+      background: #f3f8f9;
+      color: #5b7279;
+      font-size: .68rem;
+      font-weight: 600;
+      line-height: 1.35;
+      letter-spacing: .025em;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 760px) {
+      .people-pi-section .pi-profile-mark {
+        width: 160px;
+        height: 100px;
+        min-height: 100px;
+        max-height: 100px;
+        margin: 0 auto;
+      }
+      .people-pi-section .pi-profile-mark strong {
+        margin-top: 10px;
+        font-size: 2.3rem;
+      }
+    }
+</style>
 
 
 
@@ -523,7 +581,7 @@
 
 <section class="section people-group-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Research Assistants</h2></div><span class="people-count">04 MEMBERS</span></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AA</span><div><h3>Asif Mahmud Antar</h3><p>Postgraduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">AS</span><div><h3>Abrar Faiyaz Shihab</h3><p>Postgraduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">FN</span><div><h3>Foujea Afrin Nipa</h3><p>Postgraduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">MT</span><div><h3>Musfika Akhter Turna</h3><p>Postgraduate student</p></div></article></div></div></div></section><section class="section people-group-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Research Students</h2></div><span class="people-count">05 MEMBERS</span></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">RJ</span><div><h3>Rahatul Jannat</h3><p>Graduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">TI</span><div><h3>Tahjib Islam</h3><p>Graduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AA</span><div><h3>Aurgha Acharjee</h3><p>Graduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">SA</span><div><h3>Samia Akter</h3><p>Graduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AQ</span><div><h3>Azmir Arif Al Quraishi</h3><p>Graduate student</p></div></article></div></div></div></section><section class="section people-group-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Trainees</h2></div><span class="people-count">03 MEMBERS</span></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">SF</span><div><h3>Shafiullah Al Fahad</h3><p>Undergraduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">PG</span><div><h3>Prome Ghosh</h3><p>Undergraduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AR</span><div><h3>Antara Raisa</h3><p>Undergraduate student</p></div></article></div></div></div></section>
 
-<section class="section alumni-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">FORMER MEMBERS</p><h2>Alumni</h2><p class="section-subtitle">HOPE Lab acknowledges former members who contributed to its research activities.</p><p class="section-note alumni-updated">Affiliations and positions reflect information available to HOPE Lab and were last reviewed in 2026.</p></div></div><div class="people-grid alumni-grid"><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">IF</span><div><h3>Ibrahim Khalil Faisal</h3><p>Currently Biochemist, Ibne Sina Diagnostics.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">IN</span><div><h3>Iqbal Hossain Nafiz</h3><p>Currently PhD researcher at the Korea Institute of Science and Technology.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">JS</span><div><h3>Jasmin Sultana</h3><p>Alumna.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">KA</span><div><h3>Khadiza Akter</h3><p>Currently Assistant Teacher.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MM</span><div><h3>Mahzabeen Muntaha</h3><p>Currently Assistant Teacher.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MC</span><div><h3>Mohammad Nazmul Ahmed Chowdhury</h3><p>Currently BCS-cadre college teacher (gazetted).</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MB</span><div><h3>Mohammed Sajjad Hossain Bappi</h3><p>Currently PhD researcher at The Ohio State University, United States.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MK</span><div><h3>Md. Sajib Khan</h3><p>Currently Research Fellow at the National Institute of Biotechnology (NIB).</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MD</span><div><h3>Mukta Das</h3><p>Currently Lecturer, CMP College.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">RI</span><div><h3>Raihanul Islam</h3><p>Currently Biochemist at Popular Diagnostics.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">SZ</span><div><h3>Subrina Akter Zedny</h3><p>Currently PhD researcher at the University of Adelaide, Australia.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">SC</span><div><h3>Sumaiya Islam Chowdhury</h3><p>Currently Scientific Officer, BCSIR.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">TR</span><div><h3>Tanjilur Rahman</h3><p>Currently PhD researcher at the University of Queensland, Australia.</p></div></article></div></div></section>
+<section class="section alumni-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">FORMER MEMBERS</p><h2>Alumni</h2><p class="section-subtitle">HOPE Lab acknowledges former members who contributed to its research activities.</p><p class="section-note alumni-updated">Affiliations and positions are based on information shared with HOPE Lab and may not reflect subsequent changes.</p></div></div><div class="people-grid alumni-grid"><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">IF</span><div><div class="alumni-name-line"><h3>Ibrahim Khalil Faisal</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently Biochemist, Ibne Sina Diagnostics.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">IN</span><div><div class="alumni-name-line"><h3>Iqbal Hossain Nafiz</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently PhD researcher at the Korea Institute of Science and Technology.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">JS</span><div><h3>Jasmin Sultana</h3><p>Alumna.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">KA</span><div><div class="alumni-name-line"><h3>Khadiza Akter</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently Assistant Teacher.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MM</span><div><div class="alumni-name-line"><h3>Mahzabeen Muntaha</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently Assistant Teacher.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MC</span><div><div class="alumni-name-line"><h3>Mohammad Nazmul Ahmed Chowdhury</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently BCS-cadre college teacher (gazetted).</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MB</span><div><div class="alumni-name-line"><h3>Mohammed Sajjad Hossain Bappi</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently PhD researcher at The Ohio State University, United States.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MK</span><div><div class="alumni-name-line"><h3>Md. Sajib Khan</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently Research Fellow at the National Institute of Biotechnology (NIB).</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MD</span><div><div class="alumni-name-line"><h3>Mukta Das</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently Lecturer, CMP College.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">RI</span><div><div class="alumni-name-line"><h3>Raihanul Islam</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently Biochemist at Popular Diagnostics.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">SZ</span><div><div class="alumni-name-line"><h3>Subrina Akter Zedny</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently PhD researcher at the University of Adelaide, Australia.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">SC</span><div><div class="alumni-name-line"><h3>Sumaiya Islam Chowdhury</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently Scientific Officer, BCSIR.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">TR</span><div><div class="alumni-name-line"><h3>Tanjilur Rahman</h3><span class="alumni-status-year">Reported 2026</span></div><p>Currently PhD researcher at the University of Queensland, Australia.</p></div></article></div></div></section>
 
 <section class="section opportunities-section" id="prospective-students"><div class="site-shell opportunities-inner"><div><p class="eyebrow">PEOPLE AND OPPORTUNITIES</p><h2>Student Research Opportunities</h2><p>Students interested in research in microbial biochemistry, biotechnology, probiotics, functional biomolecules, genomics, and related fields are welcome to inquire about opportunities. We encourage students to have a genuine reason for pursuing research and a clear idea of how the experience may contribute to achieve their life goal. Opportunities depend on ongoing projects, available supervision, and laboratory capacity. Integrity, responsibility, and a willingness to learn are essential.</p></div><a class="button button-primary" href="./contact.html">Contact HOPE Lab <span aria-hidden="true">↗</span></a></div></section></main>
 

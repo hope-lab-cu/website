@@ -288,7 +288,20 @@
     .protocol-cta-link { display:inline-flex; align-items:center; gap:8px; padding:11px 18px; border:1px solid var(--accent); border-radius:var(--radius); color:var(--accent); font-weight:700; font-size:.82rem; text-decoration:none; white-space:nowrap; }
     .protocol-cta-link:hover { background:var(--accent); color:#fff; }
 
+    /* Research infrastructure and analytical capabilities */
+    .research-infrastructure-section { background:var(--surface-2); }
+    .research-infrastructure-section .section-heading { margin-bottom:18px; }
+    .research-infrastructure-intro { max-width:850px; margin:0 0 25px; color:var(--muted-2); font-size:.94rem; line-height:1.75; }
+    .research-infrastructure-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:stretch; }
+    .research-infrastructure-card { min-width:0; padding:22px 22px 21px; border:1px solid var(--line); border-top:2px solid #287C92; border-radius:var(--radius); background:var(--surface); box-shadow:0 5px 18px rgba(25,65,80,.045); }
+    .research-infrastructure-label { display:block; margin:0 0 12px; color:var(--accent); font:600 .61rem var(--display); letter-spacing:.095em; text-transform:uppercase; }
+    .research-infrastructure-card h3 { margin:0 0 11px; color:var(--text); font:700 1.06rem/1.4 var(--display); }
+    .research-infrastructure-card p { margin:0; color:var(--muted-2); font-size:.87rem; line-height:1.72; }
+    .research-infrastructure-card p + p { margin-top:10px; }
+
     @media (max-width:760px) {
+      .research-infrastructure-grid { grid-template-columns:1fr; }
+      .research-infrastructure-card { padding:19px; }
       .protocol-download-grid { grid-template-columns:1fr; }
       .protocol-download-card { min-height:0; padding:19px; }
       .protocol-jump { padding:14px 16px; }
@@ -326,6 +339,8 @@
     </div>
   </div>
 </section>
+
+
 
 <section class="section protocol-download-section" id="downloadable-guides" aria-labelledby="guides-heading">
   <div class="site-shell">
@@ -426,6 +441,43 @@
       </article>
 
     </div>
+  </div>
+</section>
+
+<section class="section research-infrastructure-section" id="research-infrastructure" aria-labelledby="infrastructure-heading">
+  <div class="site-shell">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">RESEARCH INFRASTRUCTURE</p>
+        <h2 id="infrastructure-heading">Research Infrastructure &amp; Analytical Capabilities</h2>
+      </div>
+    </div>
+
+    <p class="research-infrastructure-intro">Research at HOPE Lab integrates experimental microbiology and biochemistry with molecular, cellular and analytical approaches. These research workflows are supported by departmental infrastructure, including the Central Research Excellence (CRE) facility, together with specialized collaborative platforms for selected analyses.</p>
+
+    <div class="research-infrastructure-grid">
+      <article class="research-infrastructure-card">
+        <span class="research-infrastructure-label">Molecular biology &amp; cellular analysis</span>
+        <h3>Molecular &amp; Cellular Analysis</h3>
+        <p>Depending on project requirements and facility access, molecular and cellular workflows may incorporate polymerase chain reaction (PCR), reverse-transcription PCR (RT-PCR), real-time quantitative PCR (qPCR/RT-qPCR), flow cytometry, fluorescence microscopy and gel documentation imaging.</p>
+        <p>These approaches support targeted gene analysis, transcript-level measurements, cell-population assessment and fluorescence-based observation in relevant research contexts.</p>
+      </article>
+
+      <article class="research-infrastructure-card">
+        <span class="research-infrastructure-label">Biochemical &amp; analytical methods</span>
+        <h3>Biochemical &amp; Analytical Measurements</h3>
+        <p>Selected studies may incorporate spectrophotometry, microplate-based absorbance and fluorescence measurements, enzyme activity and inhibition assays, spectrofluorometry and high-performance liquid chromatography (HPLC), where suitable platforms are available through departmental or collaborative arrangements.</p>
+        <p>These analytical approaches can support biochemical characterization, enzyme kinetics, selected bioactivity measurements and chromatographic profiling.</p>
+      </article>
+
+      <article class="research-infrastructure-card">
+        <span class="research-infrastructure-label">Genomics &amp; specialized analysis</span>
+        <h3>Sequencing &amp; Specialized Analysis</h3>
+        <p>Research projects may incorporate 16S rRNA gene amplicon sequencing, microbial whole-genome sequencing and GC-MS-based metabolite profiling through established analytical and research collaborations.</p>
+        <p>HOPE Lab contributes to relevant study design, sample and workflow coordination, bioinformatic processing, genome annotation, functional analysis and biological interpretation.</p>
+      </article>
+    </div>
+
   </div>
 </section>
 

@@ -8,7 +8,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta name="description" content="Meet the principal investigator, doctoral researchers, students and alumni of HOPE Lab at the University of Chittagong, working across clinical molecular research, glycobiology and nanotechnology.">
+  <meta name="description" content="Meet the principal investigator, doctoral researchers, research assistants, students and trainees at HOPE Lab, University of Chittagong, working across microbial biochemistry, glycobiology, clinical molecular research, nanotechnology and One Health.">
 
   <meta name="theme-color" content="#f7fbfd">
 
@@ -366,7 +366,81 @@
         font-size: 2.3rem;
       }
     }
-</style>
+
+
+    /* Doctoral profiles: name at left, credentials and supervision at right. */
+    .doctoral-researchers-section .doctoral-intro,
+    .people-group-section .cohort-intro {
+      max-width: 880px;
+      margin-top: 10px;
+      color: #344b53;
+      font-family: "Source Sans 3", sans-serif;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.55;
+    }
+    .doctoral-researchers-section .doctoral-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+    }
+    .doctoral-researchers-section .doctoral-card {
+      display: grid;
+      grid-template-columns: 42px minmax(210px, 1fr) minmax(360px, 1.15fr);
+      align-items: center;
+      column-gap: 18px;
+      width: 100%;
+      min-width: 0;
+      padding: 17px 20px;
+    }
+    .doctoral-researchers-section .doctoral-card .person-marker {
+      grid-column: 1;
+      grid-row: 1;
+    }
+    .doctoral-researchers-section .doctoral-card h3 {
+      grid-column: 2;
+      margin: 0;
+      min-width: 0;
+    }
+    .doctoral-researchers-section .doctoral-meta {
+      grid-column: 3;
+      min-width: 0;
+      font-family: "Source Sans 3", sans-serif;
+      text-align: right;
+    }
+    .doctoral-researchers-section .doctoral-meta p {
+      margin: 2px 0;
+      color: #344b53;
+      font-family: "Source Sans 3", sans-serif;
+      font-size: .96rem;
+      line-height: 1.45;
+      text-align: right;
+    }
+    @media (max-width: 760px) {
+      .doctoral-researchers-section .doctoral-card {
+        grid-template-columns: 38px minmax(0, 1fr);
+        gap: 8px 13px;
+        padding: 15px 16px;
+      }
+      .doctoral-researchers-section .doctoral-card h3 {
+        grid-column: 2;
+        grid-row: 1;
+      }
+      .doctoral-researchers-section .doctoral-meta {
+        grid-column: 2;
+        grid-row: 2;
+        text-align: left;
+      }
+      .doctoral-researchers-section .doctoral-meta p {
+        text-align: left;
+      }
+      .doctoral-researchers-section .doctoral-card .person-marker {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+      }
+    }
+
+  </style>
 
 
 
@@ -585,9 +659,13 @@
 </article>
 </div></section>
 
-<section class="section people-group-section doctoral-researchers-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Doctoral Researchers</h2><p class="section-subtitle">Doctoral research spans hypertension, alloimmunization, glycosylation-related gene expression and nanoparticle characterization.</p></div></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">MK</span><div><h3>Dr. Mehrunnissa Khanom</h3><p>Doctoral researcher · MBBS, MRCP (UK), FRCP (Glasgow), MACP (USA)</p><p>Principal supervisor: Dr. Tanim Jabid Hossain</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">TC</span><div><h3>Dr. Tanzila Tabib Chowdhury</h3><p>Doctoral researcher · MBBS · Transfusion Medicine</p><p>Principal supervisor: Dr. Tanim Jabid Hossain</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">MR</span><div><h3>Monsor Rahman</h3><p>Doctoral researcher</p><p>Co-supervisor: Dr. Tanim Jabid Hossain</p></div></article></div></div></div></section>
+<section class="section people-group-section doctoral-researchers-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Doctoral Researchers</h2><p class="section-subtitle doctoral-intro">Doctoral projects include clinical and molecular research on hypertension and alloimmunization, glycosylation-related gene expression, and nanoparticle characterization.</p></div></div><div class="doctoral-list">
+  <article class="person-card doctoral-card"><span class="person-marker" aria-hidden="true">MK</span><h3>Dr. Mehrunnissa Khanom</h3><div class="doctoral-meta"><p>Doctoral researcher · MBBS, MRCP (UK), FRCP (Glasgow), MACP (USA)</p><p>Principal supervisor: Dr. Tanim Jabid Hossain</p></div></article>
+  <article class="person-card doctoral-card"><span class="person-marker" aria-hidden="true">TC</span><h3>Dr. Tanzila Tabib Chowdhury</h3><div class="doctoral-meta"><p>Doctoral researcher · MBBS · Transfusion Medicine</p><p>Principal supervisor: Dr. Tanim Jabid Hossain</p></div></article>
+  <article class="person-card doctoral-card"><span class="person-marker" aria-hidden="true">MR</span><h3>Monsor Rahman</h3><div class="doctoral-meta"><p>Doctoral researcher</p><p>Co-supervisor: Dr. Tanim Jabid Hossain</p></div></article>
+</div></div></section>
 
-<section class="section people-group-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Research Assistants</h2></div></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AA</span><div><h3>Asif Mahmud Antar</h3><p>Postgraduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">AS</span><div><h3>Abrar Faiyaz Shihab</h3><p>Postgraduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">FN</span><div><h3>Foujea Afrin Nipa</h3><p>Postgraduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">MT</span><div><h3>Musfika Akhter Turna</h3><p>Postgraduate student</p></div></article></div></div></div></section><section class="section people-group-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Research Students</h2></div></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">RJ</span><div><h3>Rahatul Jannat</h3><p>Graduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">TI</span><div><h3>Tahjib Islam</h3><p>Graduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AA</span><div><h3>Aurgha Acharjee</h3><p>Graduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">SA</span><div><h3>Samia Akter</h3><p>Graduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AQ</span><div><h3>Azmir Arif Al Quraishi</h3><p>Graduate student</p></div></article></div></div></div></section><section class="section people-group-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Trainees</h2></div></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">SF</span><div><h3>Shafiullah Al Fahad</h3><p>Undergraduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">PG</span><div><h3>Prome Ghosh</h3><p>Undergraduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AR</span><div><h3>Antara Raisa</h3><p>Undergraduate student</p></div></article></div></div></div></section>
+<section class="section people-group-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Research Assistants</h2><p class="section-subtitle cohort-intro">Most projects explore nanoparticle formulations using microbial biosurfactants or emulsifiers, pigments and exopolysaccharide-enriched extracts. Abrar Faiyaz Shihab focuses on phytopathogen biochemistry, genomics and biocontrol.</p></div></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AA</span><div><h3>Asif Mahmud Antar</h3><p>Postgraduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">AS</span><div><h3>Abrar Faiyaz Shihab</h3><p>Postgraduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">FN</span><div><h3>Foujea Afrin Nipa</h3><p>Postgraduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">MT</span><div><h3>Musfika Akhter Turna</h3><p>Postgraduate student</p></div></article></div></div></div></section><section class="section people-group-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Research Students</h2><p class="section-subtitle cohort-intro">Current research activities focus on microbial pigments and food-associated probiotic research.</p></div></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">RJ</span><div><h3>Rahatul Jannat</h3><p>Graduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">TI</span><div><h3>Tahjib Islam</h3><p>Graduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AA</span><div><h3>Aurgha Acharjee</h3><p>Graduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">SA</span><div><h3>Samia Akter</h3><p>Graduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AQ</span><div><h3>Azmir Arif Al Quraishi</h3><p>Graduate student</p></div></article></div></div></div></section><section class="section people-group-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">HOPE LAB MEMBERS</p><h2>Trainees</h2><p class="section-subtitle cohort-intro">Undergraduate trainees gain research experience in the study of microbial bioactive metabolites.</p></div></div><div class="people-grid people-pairs"><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">SF</span><div><h3>Shafiullah Al Fahad</h3><p>Undergraduate student</p></div></article><article class="person-card"><span class="person-marker" aria-hidden="true">PG</span><div><h3>Prome Ghosh</h3><p>Undergraduate student</p></div></article></div><div class="people-pair"><article class="person-card"><span class="person-marker" aria-hidden="true">AR</span><div><h3>Antara Raisa</h3><p>Undergraduate student</p></div></article></div></div></div></section>
 
 <section class="section alumni-section"><div class="site-shell"><div class="section-heading"><div><p class="eyebrow">FORMER MEMBERS</p><h2>Alumni</h2><p class="section-subtitle">HOPE Lab acknowledges former members who contributed to its research activities.</p><p class="section-note alumni-updated">Affiliations and positions are based on information shared with HOPE Lab and may not reflect subsequent changes.</p></div></div><div class="people-grid alumni-grid"><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">IF</span><div><div class="alumni-name-line"><h3>Ibrahim Khalil Faisal</h3></div><p>Currently Biochemist, Ibne Sina Diagnostics.</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">IN</span><div><div class="alumni-name-line"><h3>Iqbal Hossain Nafiz</h3></div><p>Currently PhD researcher at the Korea Institute of Science and Technology.</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">JS</span><div><h3>Jasmin Sultana</h3><p>Alumna.</p></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">KA</span><div><div class="alumni-name-line"><h3>Khadiza Akter</h3></div><p>Currently Assistant Teacher.</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MM</span><div><div class="alumni-name-line"><h3>Mahzabeen Muntaha</h3></div><p>Currently Assistant Teacher.</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MC</span><div><div class="alumni-name-line"><h3>Mohammad Nazmul Ahmed Chowdhury</h3></div><p>Currently BCS-cadre college teacher (gazetted).</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MB</span><div><div class="alumni-name-line"><h3>Mohammed Sajjad Hossain Bappi</h3></div><p>Currently PhD researcher at The Ohio State University, United States.</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MK</span><div><div class="alumni-name-line"><h3>Md. Sajib Khan</h3></div><p>Currently Research Fellow at the National Institute of Biotechnology (NIB).</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">MD</span><div><div class="alumni-name-line"><h3>Mukta Das</h3></div><p>Currently Lecturer, CMP College.</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">RI</span><div><div class="alumni-name-line"><h3>Raihanul Islam</h3></div><p>Currently Biochemist at Popular Diagnostics.</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">SZ</span><div><div class="alumni-name-line"><h3>Subrina Akter Zedny</h3></div><p>Currently PhD researcher at the University of Adelaide, Australia.</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">SC</span><div><div class="alumni-name-line"><h3>Sumaiya Islam Chowdhury</h3></div><p>Currently Scientific Officer, BCSIR.</p><span class="alumni-status-year">Reported 2026</span></div></article><article class="person-card alumni-card"><span class="person-marker" aria-hidden="true">TR</span><div><div class="alumni-name-line"><h3>Tanjilur Rahman</h3></div><p>Currently PhD researcher at the University of Queensland, Australia.</p><span class="alumni-status-year">Reported 2026</span></div></article></div></div></section>
 

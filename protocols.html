@@ -1,6 +1,5 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -242,27 +241,16 @@
     .protocol-download-card h3 { margin:0 0 9px; color:var(--text); font:700 1.08rem/1.35 var(--display); }
     .protocol-download-card p { margin:0 0 12px; color:var(--muted); font-size:.88rem; line-height:1.65; }
     .protocol-download-card p strong { color:var(--text); }
-
-    /* Method overview — shaded box with left rule (restored from original design) */
     .protocol-overview { margin:0 0 12px; padding:12px 14px; border-left:3px solid #287C92; border-radius:0 8px 8px 0; background:var(--soft); color:var(--muted-2); font-size:.82rem; line-height:1.6; }
     .protocol-overview strong { color:var(--text); }
-
-    /* Per-card member-access note */
     .protocol-download-card .protocol-member-note { margin:0 0 14px; font-size:.76rem; line-height:1.55; color:var(--muted); }
-
-    /* Per-card scope note */
     .protocol-download-card .protocol-note { margin:0 0 16px; padding:10px 0 0; border-top:1px dashed var(--line); font-size:.8rem; line-height:1.55; color:var(--muted); }
-
     .protocol-download-link { display:inline-flex; gap:9px; align-items:center; margin-top:auto; color:var(--accent); font-weight:700; font-size:.84rem; text-decoration:none; }
     .protocol-pdf-icon { display:inline-flex; flex:0 0 20px; width:20px; height:22px; align-items:center; justify-content:center; color:#B42318; }
     .protocol-pdf-icon svg { display:block; width:20px; height:22px; }
     .protocol-download-link:hover { text-decoration:underline; }
-
-    /* Section-level responsible-use note */
     .protocol-use-note { margin-top:21px; padding:17px 19px; border:1px solid var(--line); border-left:3px solid #287C92; border-radius:0 10px 10px 0; background:var(--surface); color:var(--muted-2); font-size:.87rem; line-height:1.75; }
     .protocol-use-note p { margin:0; }
-
-    /* Jump navigation */
     .protocol-jump { margin:21px 0 0; padding:16px 20px; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface); }
     .protocol-jump-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 30px; margin:0; padding:0; list-style:none; }
     .protocol-jump-list li { border-top:1px solid var(--line); }
@@ -272,8 +260,6 @@
     .protocol-jump-n { font:700 .66rem var(--display); color:var(--accent); letter-spacing:.06em; padding-top:2px; }
     .protocol-jump-t { font-size:.85rem; line-height:1.45; color:var(--text); }
     .protocol-jump-f { display:block; margin-top:3px; font:700 .56rem var(--display); letter-spacing:.1em; color:var(--muted); }
-
-    /* FAQ */
     .protocol-faq { margin-top:18px; border-top:1px solid var(--line); }
     .protocol-faq details { border-bottom:1px solid var(--line); }
     .protocol-faq summary { position:relative; padding:16px 34px 16px 0; cursor:pointer; list-style:none; color:var(--text); font:700 .95rem/1.45 var(--display); }
@@ -282,27 +268,32 @@
     .protocol-faq details[open] summary::after { content:"–"; }
     .protocol-faq p { margin:0 0 18px; color:var(--muted-2); font-size:.88rem; line-height:1.7; max-width:78ch; }
     .protocol-faq a { color:var(--accent); }
-
-    /* Closing CTA */
     .protocol-cta { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px; margin-top:24px; padding:22px; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface); box-shadow:var(--shadow); }
     .protocol-cta p { margin:0; max-width:62ch; color:var(--muted-2); font-size:.9rem; line-height:1.65; }
     .protocol-cta-link { display:inline-flex; align-items:center; gap:8px; padding:11px 18px; border:1px solid var(--accent); border-radius:var(--radius); color:var(--accent); font-weight:700; font-size:.82rem; text-decoration:none; white-space:nowrap; }
     .protocol-cta-link:hover { background:var(--accent); color:#fff; }
 
-    /* Research infrastructure and analytical capabilities */
+    /* Four research areas: a balanced two-column layout that follows the site's existing card language. */
     .research-infrastructure-section { background:var(--surface-2); }
     .research-infrastructure-section .section-heading { margin-bottom:18px; }
-    .research-infrastructure-intro { max-width:850px; margin:0 0 25px; color:var(--muted-2); font-size:.94rem; line-height:1.75; }
-    .research-infrastructure-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:stretch; }
-    .research-infrastructure-card { min-width:0; padding:22px 22px 21px; border:1px solid var(--line); border-top:2px solid #287C92; border-radius:var(--radius); background:var(--surface); box-shadow:0 5px 18px rgba(25,65,80,.045); }
-    .research-infrastructure-label { display:block; margin:0 0 12px; color:var(--accent); font:600 .61rem var(--display); letter-spacing:.095em; text-transform:uppercase; }
-    .research-infrastructure-card h3 { margin:0 0 11px; color:var(--text); font:700 1.06rem/1.4 var(--display); }
-    .research-infrastructure-card p { margin:0; color:var(--muted-2); font-size:.87rem; line-height:1.72; }
+    .research-infrastructure-intro { max-width:930px; margin:0 0 27px; color:var(--muted-2); font-size:.96rem; line-height:1.78; }
+    .research-infrastructure-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; align-items:stretch; }
+    .research-infrastructure-card { min-width:0; padding:24px 25px 23px; border:1px solid var(--line); border-top:3px solid #287C92; border-radius:var(--radius); background:linear-gradient(145deg,#ffffff,#f9fcfd); box-shadow:0 7px 22px rgba(25,65,80,.055); }
+    .research-infrastructure-card:nth-child(2) { border-top-color:#5e9b84; }
+    .research-infrastructure-card:nth-child(3) { border-top-color:#7f9d72; }
+    .research-infrastructure-card:nth-child(4) { border-top-color:#b28b68; }
+    .research-infrastructure-label { display:inline-flex; align-items:center; margin:0 0 13px; padding:5px 9px; border:1px solid color-mix(in srgb,var(--accent) 20%,var(--line)); border-radius:999px; color:var(--accent); background:var(--soft); font:700 .59rem/1.4 var(--display); letter-spacing:.085em; text-transform:uppercase; }
+    .research-infrastructure-card h3 { margin:0 0 12px; color:var(--text); font:700 1.13rem/1.4 var(--display); letter-spacing:-.015em; }
+    .research-infrastructure-card p { margin:0; color:var(--muted-2); font-size:.9rem; line-height:1.72; }
     .research-infrastructure-card p + p { margin-top:10px; }
+    .research-infrastructure-list { display:grid; gap:10px; margin:0; padding:0; list-style:none; }
+    .research-infrastructure-list li { position:relative; padding-left:17px; color:var(--muted-2); font-size:.88rem; line-height:1.68; }
+    .research-infrastructure-list li::before { position:absolute; top:.68em; left:1px; width:6px; height:6px; border-radius:50%; background:var(--accent); content:""; }
+    .research-infrastructure-list strong { color:var(--text); font-weight:700; }
 
     @media (max-width:760px) {
-      .research-infrastructure-grid { grid-template-columns:1fr; }
-      .research-infrastructure-card { padding:19px; }
+      .research-infrastructure-grid { grid-template-columns:1fr; gap:14px; }
+      .research-infrastructure-card { padding:20px; }
       .protocol-download-grid { grid-template-columns:1fr; }
       .protocol-download-card { min-height:0; padding:19px; }
       .protocol-jump { padding:14px 16px; }
@@ -311,7 +302,6 @@
     }
   </style>
 </head>
-
 <body data-design="coastal" data-page="protocols">
 <a class="skip-link" href="#main">Skip to content</a>
 
@@ -322,202 +312,216 @@
       <span class="brand-copy"><small>University of Chittagong</small></span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">Menu</button>
-    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a class="nav-link" href="./index.html">Home</a><a class="nav-link" href="./research.html">Research</a><a class="nav-link" href="./publications.html">Publications &amp; Preprints</a><a class="nav-link" href="./people.html">People</a><a class="nav-link active" href="./protocols.html" aria-current="page">Protocols &amp; Resources</a><a class="nav-link" href="./contact.html">Contact</a><a class="nav-cta" href="./contact.html">Get in touch <span aria-hidden="true">↗</span></a></nav>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" href="./index.html">Home</a>
+      <a class="nav-link" href="./research.html">Research</a>
+      <a class="nav-link" href="./publications.html">Publications &amp; Preprints</a>
+      <a class="nav-link" href="./people.html">People</a>
+      <a class="nav-link active" href="./protocols.html" aria-current="page">Protocols &amp; Resources</a>
+      <a class="nav-link" href="./contact.html">Contact</a>
+      <a class="nav-cta" href="./contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+    </nav>
   </div>
 </header>
 
 <main id="main">
-
-<section class="hero hero-home site-cover-hero page-cover-hero protocols-hero">
-  <div class="site-shell hero-grid">
-    <div class="hero-intro">
-      <p class="hero-label">HOPE LAB METHODS LIBRARY</p>
-      <div class="hero-visual page-cover-visual">
-        <img src="./assets/images/Laboratory-methods-experimental-protocols.png" alt="HOPE Lab laboratory methods and experimental protocols, including microbiology, biochemical assays and analytical research workflows" fetchpriority="high" onerror="this.onerror=null;this.src='./assets/images/home-science.webp'">
-        <p class="visual-caption">MICROBIAL METHODS • BIOCHEMISTRY • ANALYTICAL WORKFLOWS</p>
+  <section class="hero hero-home site-cover-hero page-cover-hero protocols-hero">
+    <div class="site-shell hero-grid">
+      <div class="hero-intro">
+        <p class="hero-label">HOPE LAB METHODS LIBRARY</p>
+        <div class="hero-visual page-cover-visual">
+          <img src="./assets/images/Laboratory-methods-experimental-protocols.png" alt="HOPE Lab laboratory methods and experimental protocols, including microbiology, biochemical assays and analytical research workflows" fetchpriority="high" onerror="this.onerror=null;this.src='./assets/images/home-science.webp'">
+          <p class="visual-caption">MICROBIAL METHODS • BIOCHEMISTRY • ANALYTICAL WORKFLOWS</p>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <h1><span>Protocols &amp;</span><br><em>Resources.</em></h1>
+        <p class="hero-description">This collection presents specific laboratory and analytical methods commonly used in HOPE Lab research and student training at the Department of Biochemistry and Molecular Biology, University of Chittagong. The downloadable guides are maintained for convenient access by HOPE Lab members and students, with method summaries covering microbial culture and preservation, antimicrobial susceptibility testing, probiotic aggregation, emulsification, antioxidant screening, hydrolytic enzyme activity and 16S rRNA amplicon analysis.</p>
       </div>
     </div>
-    <div class="hero-copy">
-      <h1><span>Protocols &amp;</span><br><em>Resources.</em></h1>
-      <p class="hero-description">This collection presents specific laboratory and analytical methods commonly used in HOPE Lab research and student training at the Department of Biochemistry and Molecular Biology, University of Chittagong. The downloadable guides are maintained for convenient access by HOPE Lab members and students, with method summaries covering microbial culture and preservation, antimicrobial susceptibility testing, probiotic aggregation, emulsification, antioxidant screening, hydrolytic enzyme activity and 16S rRNA amplicon analysis.</p>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section class="section protocol-download-section" id="downloadable-guides" aria-labelledby="guides-heading">
-  <div class="site-shell">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">METHODS USED IN HOPE LAB</p>
-        <h2 id="guides-heading">Protocols and Research Workflows</h2>
+  <section class="section protocol-download-section" id="downloadable-guides" aria-labelledby="guides-heading">
+    <div class="site-shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">METHODS USED IN HOPE LAB</p>
+          <h2 id="guides-heading">Protocols and Research Workflows</h2>
+        </div>
+      </div>
+
+      <blockquote class="protocol-use-note">
+        <p><strong>Scope and responsible use.</strong> This collection presents laboratory and analytical methods employed in HOPE Lab research and used in student training. The documents are shared here for convenient access by HOPE Lab members and students. Protocols may have been adapted to specific organisms, samples, instruments and experimental objectives; their suitability and reproducibility under different conditions have not necessarily been established. Researchers using these materials outside HOPE Lab should independently assess and validate the methods and assume responsibility for their application and interpretation.</p>
+      </blockquote>
+
+      <nav class="protocol-jump" aria-label="Protocols on this page">
+        <p class="eyebrow">ON THIS PAGE</p>
+        <ol class="protocol-jump-list">
+          <li><a href="#protocol-01"><span class="protocol-jump-n">01</span><span><span class="protocol-jump-t">Culture media, colony isolation, purification and preservation</span><span class="protocol-jump-f">CULTURE &amp; ISOLATION</span></span></a></li>
+          <li><a href="#protocol-02"><span class="protocol-jump-n">02</span><span><span class="protocol-jump-t">Antimicrobial susceptibility testing (AST)</span><span class="protocol-jump-f">SUSCEPTIBILITY TESTING</span></span></a></li>
+          <li><a href="#protocol-03"><span class="protocol-jump-n">03</span><span><span class="protocol-jump-t">LAB autoaggregation and coaggregation assays</span><span class="protocol-jump-f">PROBIOTIC CHARACTERISATION</span></span></a></li>
+          <li><a href="#protocol-04"><span class="protocol-jump-n">04</span><span><span class="protocol-jump-t">Emulsification index (E24) assay</span><span class="protocol-jump-f">EMULSIFICATION ASSAY</span></span></a></li>
+          <li><a href="#protocol-05"><span class="protocol-jump-n">05</span><span><span class="protocol-jump-t">16S rRNA amplicon analysis with QIIME 2 and DADA2</span><span class="protocol-jump-f">SEQUENCE ANALYSIS</span></span></a></li>
+          <li><a href="#protocol-06"><span class="protocol-jump-n">06</span><span><span class="protocol-jump-t">DPPH radical scavenging assay</span><span class="protocol-jump-f">ANTIOXIDANT ASSAY</span></span></a></li>
+          <li><a href="#protocol-07"><span class="protocol-jump-n">07</span><span><span class="protocol-jump-t">Hydrolytic enzyme screening</span><span class="protocol-jump-f">ENZYME SCREENING</span></span></a></li>
+        </ol>
+      </nav>
+
+      <div class="protocol-download-grid">
+        <article class="protocol-download-card" id="protocol-01">
+          <div class="protocol-download-top"><span class="protocol-download-code">01</span><span class="protocol-download-format">PDF · CULTURE &amp; ISOLATION</span></div>
+          <h3>Microbial Culture Media, Colony Isolation, Purification and Preservation</h3>
+          <p><strong>Objective:</strong> Explain the roles of culture-media selection, colony isolation, purity assessment and preservation documentation in supervised microbiology research.</p>
+          <div class="protocol-overview"><strong>Method overview:</strong> Culture media are selected for the organism and the question being asked, then checked for performance and sterility before use. Isolation serves two purposes — streak-plate work separates individual colonies from a mixed sample, while spread-plate work is used for enumeration. Purity is judged from colony morphology and confirmed by subculture, and purified isolates are preserved with the records needed to maintain authenticated cultures.</div>
+          <p class="protocol-note"><strong>Note:</strong> Operational culture conditions are governed by institutionally approved standard operating procedures.</p>
+          <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to microbial culture media, colony isolation, purification and preservation methods used in relevant research and training.</p>
+          <a class="protocol-download-link" href="./assets/protocols/hope-lab-01-microbial-culture-media-isolation-purification-preservation-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download microbial culture and isolation reference (PDF)</a>
+        </article>
+
+        <article class="protocol-download-card" id="protocol-02">
+          <div class="protocol-download-top"><span class="protocol-download-code">02</span><span class="protocol-download-format">PDF · SUSCEPTIBILITY TESTING</span></div>
+          <h3>Antimicrobial Susceptibility Testing (AST)</h3>
+          <p><strong>Objective:</strong> Summarize the principles, standardization requirements and reporting considerations for antimicrobial susceptibility testing.</p>
+          <div class="protocol-overview"><strong>Method overview:</strong> Susceptibility testing asks how well an antimicrobial inhibits a given organism, and gives a meaningful answer only when every step is standardised. Disk diffusion measures the inhibition zone produced as an antimicrobial diffuses into an inoculated agar plate, while dilution methods determine the minimum inhibitory concentration in liquid or agar media. Interpretation uses organism-specific criteria, each run includes reference quality-control strains, and results are reported with the criteria applied and the limits of the method used.</div>
+          <p class="protocol-note"><strong>Note:</strong> Does not reproduce proprietary breakpoint tables or provide an executable AST procedure. The current CLSI standard should be consulted for interpretation.</p>
+          <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to antimicrobial susceptibility testing methods used in relevant research and training.</p>
+          <a class="protocol-download-link" href="./assets/protocols/hope-lab-02-antimicrobial-susceptibility-testing-ast-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download antimicrobial susceptibility testing reference (PDF)</a>
+        </article>
+
+        <article class="protocol-download-card" id="protocol-03">
+          <div class="protocol-download-top"><span class="protocol-download-code">03</span><span class="protocol-download-format">PDF · PROBIOTIC CHARACTERISATION</span></div>
+          <h3>LAB Autoaggregation and Coaggregation Assays</h3>
+          <p><strong>Objective:</strong> Describe in-vitro aggregation characteristics relevant to the phenotypic evaluation of probiotic lactic acid bacteria.</p>
+          <div class="protocol-overview"><strong>Method overview:</strong> Aggregation is a phenotypic property examined alongside other probiotic characteristics. In the autoaggregation assay a standardised cell suspension is left undisturbed and its optical density is followed over time, giving the proportion of cells that settle out of suspension. In the coaggregation assay two strains are mixed in a defined ratio and the measurement is compared against each monoculture, with matrix controls and replicate readings throughout.</div>
+          <p class="protocol-note"><strong>Note:</strong> Limitations apply when inferring adhesion-related properties from in-vitro aggregation.</p>
+          <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to LAB autoaggregation and coaggregation assays used in relevant research and training.</p>
+          <a class="protocol-download-link" href="./assets/protocols/hope-lab-03-lab-autoaggregation-coaggregation-assays-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download LAB autoaggregation and coaggregation reference (PDF)</a>
+        </article>
+
+        <article class="protocol-download-card" id="protocol-04">
+          <div class="protocol-download-top"><span class="protocol-download-code">04</span><span class="protocol-download-format">PDF · EMULSIFICATION ASSAY</span></div>
+          <h3>Emulsification Index (E24) Assay</h3>
+          <p><strong>Objective:</strong> Estimate the proportion of a liquid mixture represented by a stable emulsion after 24 hours.</p>
+          <div class="protocol-overview"><strong>Method overview:</strong> The E24 assay estimates how much of a liquid column remains a stable emulsion 24 hours after a test material has been mixed with oil. Pre-prepared, cell-free, non-viable material is combined with a selected food-grade oil, mixed under defined conditions and left to stand; the emulsion layer is then measured against the total liquid height and expressed as the emulsification index. Matched matrix and positive reference controls are run alongside, and replicates are documented.</div>
+          <p class="protocol-note"><strong>Note:</strong> Interpretation limits apply to the E24 value under the conditions of the assay.</p>
+          <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to emulsification index (E24) methods used in relevant research and training.</p>
+          <a class="protocol-download-link" href="./assets/protocols/hope-lab-04-emulsification-index-e24-assay-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download emulsification index (E24) assay reference (PDF)</a>
+        </article>
+
+        <article class="protocol-download-card" id="protocol-05">
+          <div class="protocol-download-top"><span class="protocol-download-code">05</span><span class="protocol-download-format">PDF · SEQUENCE ANALYSIS</span></div>
+          <h3>16S rRNA Amplicon Analysis with QIIME 2 and DADA2</h3>
+          <p><strong>Objective:</strong> Infer amplicon sequence variants and characterize taxonomic composition and microbial community diversity from processed 16S rRNA sequence data.</p>
+          <div class="protocol-overview"><strong>Method overview:</strong> The workflow begins after sequencing, with digital FASTQ files and a manifest that is validated before import. Sequences are quality-inspected and denoised with DADA2, which resolves amplicon sequence variants rather than clustering at an arbitrary similarity threshold. The resulting feature table supports taxonomic classification and diversity analysis, with control samples reviewed before results are accepted and commands, parameters and software versions retained for reproducibility.</div>
+          <p class="protocol-note"><strong>Note:</strong> Starts from digital FASTQ files and excludes wet-lab sample processing.</p>
+          <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to 16S rRNA amplicon analysis with QIIME 2 and DADA2 used in relevant research and training.</p>
+          <a class="protocol-download-link" href="./assets/protocols/hope-lab-05-16s-rrna-amplicon-analysis-qiime-2-dada2-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download 16S rRNA amplicon analysis workflow (PDF)</a>
+        </article>
+
+        <article class="protocol-download-card" id="protocol-06">
+          <div class="protocol-download-top"><span class="protocol-download-code">06</span><span class="protocol-download-format">PDF · ANTIOXIDANT ASSAY</span></div>
+          <h3>DPPH Radical Scavenging Assay for Antioxidant Activity</h3>
+          <p><strong>Objective:</strong> Estimate in-vitro radical-scavenging capacity using the DPPH colorimetric assay.</p>
+          <div class="protocol-overview"><strong>Method overview:</strong> The DPPH assay is colorimetric — a stable radical reagent loses its colour as it is reduced by antioxidant compounds in the sample, so the fall in absorbance is used as a proxy for radical-scavenging activity. Reliable results depend on a sample blank for the sample's own colour, a reagent blank, and a positive antioxidant reference run alongside. Scavenging is calculated from blank-corrected absorbance, and samples are normally read across a concentration series rather than from a single point.</div>
+          <p class="protocol-note"><strong>Note:</strong> Reports in-vitro radical-scavenging capacity under the conditions of the assay.</p>
+          <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to DPPH radical-scavenging methods used in relevant research and training.</p>
+          <a class="protocol-download-link" href="./assets/protocols/hope-lab-06-dpph-radical-scavenging-antioxidant-assay-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download DPPH antioxidant assay reference (PDF)</a>
+        </article>
+
+        <article class="protocol-download-card" id="protocol-07">
+          <div class="protocol-download-top"><span class="protocol-download-code">07</span><span class="protocol-download-format">PDF · ENZYME SCREENING</span></div>
+          <h3>Hydrolytic Enzyme Screening: Protease, Pectinase, Cellulase and Amylase</h3>
+          <p><strong>Objective:</strong> Summarize substrate-specific approaches for evaluating extracellular hydrolytic enzyme-associated activity.</p>
+          <div class="protocol-overview"><strong>Method overview:</strong> Screening for extracellular hydrolytic enzymes is substrate-driven: each enzyme class is paired with a substrate it acts on and a way of making that action visible on a plate. Protease is typically examined with a protein substrate such as skim milk or casein, pectinase with pectin, cellulase with a cellulose derivative and amylase with starch, each developed so that degradation appears as a clearing or halo around the colony. Growth context, blank and reference controls and consistent halo reporting all matter.</div>
+          <p class="protocol-note"><strong>Note:</strong> Plate-based screening indicates substrate-associated activity under the test conditions; it does not by itself establish enzyme identity or yield.</p>
+          <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to protease, pectinase, cellulase and amylase screening methods used in relevant research and training.</p>
+          <a class="protocol-download-link" href="./assets/protocols/hope-lab-07-hydrolytic-enzyme-screening-protease-pectinase-cellulase-amylase-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download hydrolytic enzyme screening reference (PDF)</a>
+        </article>
       </div>
     </div>
+  </section>
 
-    <blockquote class="protocol-use-note">
-      <p><strong>Scope and responsible use.</strong> This collection presents laboratory and analytical methods employed in HOPE Lab research and used in student training. The documents are shared here for convenient access by HOPE Lab members and students. Protocols may have been adapted to specific organisms, samples, instruments and experimental objectives; their suitability and reproducibility under different conditions have not necessarily been established. Researchers using these materials outside HOPE Lab should independently assess and validate the methods and assume responsibility for their application and interpretation.</p>
-    </blockquote>
+  <section class="section research-infrastructure-section" id="research-infrastructure" aria-labelledby="infrastructure-heading">
+    <div class="site-shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">RESEARCH METHODS &amp; FACILITIES</p>
+          <h2 id="infrastructure-heading">Molecular, Biochemical &amp; Analytical Methods</h2>
+        </div>
+      </div>
 
-    <nav class="protocol-jump" aria-label="Protocols on this page">
-      <p class="eyebrow">ON THIS PAGE</p>
-      <ol class="protocol-jump-list">
-        <li><a href="#protocol-01"><span class="protocol-jump-n">01</span><span><span class="protocol-jump-t">Culture media, colony isolation, purification and preservation</span><span class="protocol-jump-f">CULTURE &amp; ISOLATION</span></span></a></li>
-        <li><a href="#protocol-02"><span class="protocol-jump-n">02</span><span><span class="protocol-jump-t">Antimicrobial susceptibility testing (AST)</span><span class="protocol-jump-f">SUSCEPTIBILITY TESTING</span></span></a></li>
-        <li><a href="#protocol-03"><span class="protocol-jump-n">03</span><span><span class="protocol-jump-t">LAB autoaggregation and coaggregation assays</span><span class="protocol-jump-f">PROBIOTIC CHARACTERISATION</span></span></a></li>
-        <li><a href="#protocol-04"><span class="protocol-jump-n">04</span><span><span class="protocol-jump-t">Emulsification index (E24) assay</span><span class="protocol-jump-f">EMULSIFICATION ASSAY</span></span></a></li>
-        <li><a href="#protocol-05"><span class="protocol-jump-n">05</span><span><span class="protocol-jump-t">16S rRNA amplicon analysis with QIIME 2 and DADA2</span><span class="protocol-jump-f">SEQUENCE ANALYSIS</span></span></a></li>
-        <li><a href="#protocol-06"><span class="protocol-jump-n">06</span><span><span class="protocol-jump-t">DPPH radical scavenging assay</span><span class="protocol-jump-f">ANTIOXIDANT ASSAY</span></span></a></li>
-        <li><a href="#protocol-07"><span class="protocol-jump-n">07</span><span><span class="protocol-jump-t">Hydrolytic enzyme screening</span><span class="protocol-jump-f">ENZYME SCREENING</span></span></a></li>
-      </ol>
-    </nav>
+      <p class="research-infrastructure-intro">Research at HOPE Lab integrates core experimental biochemistry, molecular biology and microbiology workflows with molecular, cellular, analytical and computational approaches. In-house bench and bioinformatics workflows are complemented by shared departmental infrastructure in the Department of Biochemistry and Molecular Biology, including facilities developed through initiatives of the University Grants Commission (UGC), the Ministry of Education and the Ministry of Science and Technology (MOST), together with the Centre for Research Excellence (CRE). Specialized analyses are supported through established research collaborations.</p>
 
-    <div class="protocol-download-grid">
+      <div class="research-infrastructure-grid">
+        <article class="research-infrastructure-card">
+          <span class="research-infrastructure-label">Core bench workflows</span>
+          <h3>Biochemical &amp; Microbial Assays</h3>
+          <p>Routine experimental work in the HOPE Lab research space includes standardized biochemical and microbial workflows such as:</p>
+          <ul class="research-infrastructure-list">
+            <li><strong>Microbial Characterization &amp; Phenotyping:</strong> Selective media preparation, streak- and spread-plate isolation, culture preservation, and antimicrobial susceptibility testing using disk diffusion and broth microdilution MIC methods.</li>
+            <li><strong>Probiotic &amp; Bioactivity Profiling:</strong> Acid and bile tolerance, autoaggregation and coaggregation assays, emulsification index (E₂₄), and radical-scavenging assays (DPPH/ABTS).</li>
+            <li><strong>Biopolymer &amp; Enzyme Characterization:</strong> Extraction and functional screening of microbial exopolysaccharides (EPS), bioactive pigments, biosurfactants, and extracellular hydrolytic enzymes, including protease, pectinase, cellulase and amylase.</li>
+          </ul>
+        </article>
 
-      <article class="protocol-download-card" id="protocol-01">
-        <div class="protocol-download-top"><span class="protocol-download-code">01</span><span class="protocol-download-format">PDF · CULTURE &amp; ISOLATION</span></div>
-        <h3>Microbial Culture Media, Colony Isolation, Purification and Preservation</h3>
-        <p><strong>Objective:</strong> Explain the roles of culture-media selection, colony isolation, purity assessment and preservation documentation in supervised microbiology research.</p>
-        <div class="protocol-overview"><strong>Method overview:</strong> Culture media are selected for the organism and the question being asked, then checked for performance and sterility before use. Isolation serves two purposes — streak-plate work separates individual colonies from a mixed sample, while spread-plate work is used for enumeration. Purity is judged from colony morphology and confirmed by subculture, and purified isolates are preserved with the records needed to maintain authenticated cultures.</div>
-        <p class="protocol-note"><strong>Note:</strong> Operational culture conditions are governed by institutionally approved standard operating procedures.</p>
-        <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to microbial culture media, colony isolation, purification and preservation methods used in relevant research and training.</p>
-        <a class="protocol-download-link" href="./assets/protocols/hope-lab-01-microbial-culture-media-isolation-purification-preservation-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download microbial culture and isolation reference (PDF)</a>
-      </article>
+        <article class="research-infrastructure-card">
+          <span class="research-infrastructure-label">Molecular biology &amp; cellular analysis</span>
+          <h3>Molecular &amp; Cellular Analysis</h3>
+          <p>Shared departmental and CRE platforms support workflows involving polymerase chain reaction (PCR), reverse-transcription PCR (RT-PCR), real-time quantitative PCR (qPCR/RT-qPCR), flow cytometry, fluorescence microscopy and gel documentation imaging.</p>
+          <p>These facilities support targeted gene detection, antimicrobial resistance gene screening, transcript-level quantification, cell-population profiling and fluorescence-based cellular observation.</p>
+        </article>
 
-      <article class="protocol-download-card" id="protocol-02">
-        <div class="protocol-download-top"><span class="protocol-download-code">02</span><span class="protocol-download-format">PDF · SUSCEPTIBILITY TESTING</span></div>
-        <h3>Antimicrobial Susceptibility Testing (AST)</h3>
-        <p><strong>Objective:</strong> Summarize the principles, standardization requirements and reporting considerations for antimicrobial susceptibility testing.</p>
-        <div class="protocol-overview"><strong>Method overview:</strong> Susceptibility testing asks how well an antimicrobial inhibits a given organism, and gives a meaningful answer only when every step is standardised. Disk diffusion measures the inhibition zone produced as an antimicrobial diffuses into an inoculated agar plate, while dilution methods determine the minimum inhibitory concentration in liquid or agar media. Interpretation uses organism-specific criteria, each run includes reference quality-control strains, and results are reported with the criteria applied and the limits of the method used.</div>
-        <p class="protocol-note"><strong>Note:</strong> Does not reproduce proprietary breakpoint tables or provide an executable AST procedure. The current CLSI standard should be consulted for interpretation.</p>
-        <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to antimicrobial susceptibility testing methods used in relevant research and training.</p>
-        <a class="protocol-download-link" href="./assets/protocols/hope-lab-02-antimicrobial-susceptibility-testing-ast-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download antimicrobial susceptibility testing reference (PDF)</a>
-      </article>
+        <article class="research-infrastructure-card">
+          <span class="research-infrastructure-label">Biochemical &amp; analytical methods</span>
+          <h3>Biochemical &amp; Analytical Measurements</h3>
+          <p>Dedicated and shared departmental analytical facilities support UV-Vis spectrophotometry, microplate-based absorbance and fluorescence assays, enzyme activity and inhibition kinetics, spectrofluorometry, and high-performance liquid chromatography (HPLC).</p>
+          <p>These methods support quantitative bioactivity profiling, metabolite separation, enzyme kinetics and biochemical characterization.</p>
+        </article>
 
-      <article class="protocol-download-card" id="protocol-03">
-        <div class="protocol-download-top"><span class="protocol-download-code">03</span><span class="protocol-download-format">PDF · PROBIOTIC CHARACTERISATION</span></div>
-        <h3>LAB Autoaggregation and Coaggregation Assays</h3>
-        <p><strong>Objective:</strong> Describe in-vitro aggregation characteristics relevant to the phenotypic evaluation of probiotic lactic acid bacteria.</p>
-        <div class="protocol-overview"><strong>Method overview:</strong> Aggregation is a phenotypic property examined alongside other probiotic characteristics. In the autoaggregation assay a standardised cell suspension is left undisturbed and its optical density is followed over time, giving the proportion of cells that settle out of suspension. In the coaggregation assay two strains are mixed in a defined ratio and the measurement is compared against each monoculture, with matrix controls and replicate readings throughout.</div>
-        <p class="protocol-note"><strong>Note:</strong> Limitations apply when inferring adhesion-related properties from in-vitro aggregation.</p>
-        <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to LAB autoaggregation and coaggregation assays used in relevant research and training.</p>
-        <a class="protocol-download-link" href="./assets/protocols/hope-lab-03-lab-autoaggregation-coaggregation-assays-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download LAB autoaggregation and coaggregation reference (PDF)</a>
-      </article>
-
-      <article class="protocol-download-card" id="protocol-04">
-        <div class="protocol-download-top"><span class="protocol-download-code">04</span><span class="protocol-download-format">PDF · EMULSIFICATION ASSAY</span></div>
-        <h3>Emulsification Index (E24) Assay</h3>
-        <p><strong>Objective:</strong> Estimate the proportion of a liquid mixture represented by a stable emulsion after 24 hours.</p>
-        <div class="protocol-overview"><strong>Method overview:</strong> The E24 assay estimates how much of a liquid column remains a stable emulsion 24 hours after a test material has been mixed with oil. Pre-prepared, cell-free, non-viable material is combined with a selected food-grade oil, mixed under defined conditions and left to stand; the emulsion layer is then measured against the total liquid height and expressed as the emulsification index. Matched matrix and positive reference controls are run alongside, and replicates are documented.</div>
-        <p class="protocol-note"><strong>Note:</strong> Interpretation limits apply to the E24 value under the conditions of the assay.</p>
-        <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to emulsification index (E24) methods used in relevant research and training.</p>
-        <a class="protocol-download-link" href="./assets/protocols/hope-lab-04-emulsification-index-e24-assay-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download emulsification index (E24) assay reference (PDF)</a>
-      </article>
-
-      <article class="protocol-download-card" id="protocol-05">
-        <div class="protocol-download-top"><span class="protocol-download-code">05</span><span class="protocol-download-format">PDF · SEQUENCE ANALYSIS</span></div>
-        <h3>16S rRNA Amplicon Analysis with QIIME 2 and DADA2</h3>
-        <p><strong>Objective:</strong> Infer amplicon sequence variants and characterize taxonomic composition and microbial community diversity from processed 16S rRNA sequence data.</p>
-        <div class="protocol-overview"><strong>Method overview:</strong> The workflow begins after sequencing, with digital FASTQ files and a manifest that is validated before import. Sequences are quality-inspected and denoised with DADA2, which resolves amplicon sequence variants rather than clustering at an arbitrary similarity threshold. The resulting feature table supports taxonomic classification and diversity analysis, with control samples reviewed before results are accepted and commands, parameters and software versions retained for reproducibility.</div>
-        <p class="protocol-note"><strong>Note:</strong> Starts from digital FASTQ files and excludes wet-lab sample processing.</p>
-        <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to 16S rRNA amplicon analysis with QIIME 2 and DADA2 used in relevant research and training.</p>
-        <a class="protocol-download-link" href="./assets/protocols/hope-lab-05-16s-rrna-amplicon-analysis-qiime-2-dada2-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download 16S rRNA amplicon analysis workflow (PDF)</a>
-      </article>
-
-      <article class="protocol-download-card" id="protocol-06">
-        <div class="protocol-download-top"><span class="protocol-download-code">06</span><span class="protocol-download-format">PDF · ANTIOXIDANT ASSAY</span></div>
-        <h3>DPPH Radical Scavenging Assay for Antioxidant Activity</h3>
-        <p><strong>Objective:</strong> Estimate in-vitro radical-scavenging capacity using the DPPH colorimetric assay.</p>
-        <div class="protocol-overview"><strong>Method overview:</strong> The DPPH assay is colorimetric — a stable radical reagent loses its colour as it is reduced by antioxidant compounds in the sample, so the fall in absorbance is used as a proxy for radical-scavenging activity. Reliable results depend on a sample blank for the sample's own colour, a reagent blank, and a positive antioxidant reference run alongside. Scavenging is calculated from blank-corrected absorbance, and samples are normally read across a concentration series rather than from a single point.</div>
-        <p class="protocol-note"><strong>Note:</strong> Reports in-vitro radical-scavenging capacity under the conditions of the assay.</p>
-        <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to DPPH radical-scavenging methods used in relevant research and training.</p>
-        <a class="protocol-download-link" href="./assets/protocols/hope-lab-06-dpph-radical-scavenging-antioxidant-assay-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download DPPH antioxidant assay reference (PDF)</a>
-      </article>
-
-      <article class="protocol-download-card" id="protocol-07">
-        <div class="protocol-download-top"><span class="protocol-download-code">07</span><span class="protocol-download-format">PDF · ENZYME SCREENING</span></div>
-        <h3>Hydrolytic Enzyme Screening: Protease, Pectinase, Cellulase and Amylase</h3>
-        <p><strong>Objective:</strong> Summarize substrate-specific approaches for evaluating extracellular hydrolytic enzyme-associated activity.</p>
-        <div class="protocol-overview"><strong>Method overview:</strong> Screening for extracellular hydrolytic enzymes is substrate-driven: each enzyme class is paired with a substrate it acts on and a way of making that action visible on a plate. Protease is typically examined with a protein substrate such as skim milk or casein, pectinase with pectin, cellulase with a cellulose derivative and amylase with starch, each developed so that degradation appears as a clearing or halo around the colony. Growth context, blank and reference controls and consistent halo reporting all matter.</div>
-        <p class="protocol-note"><strong>Note:</strong> Plate-based screening indicates substrate-associated activity under the test conditions; it does not by itself establish enzyme identity or yield.</p>
-        <p class="protocol-member-note">HOPE Lab member copy: retained for convenient student reference to protease, pectinase, cellulase and amylase screening methods used in relevant research and training.</p>
-        <a class="protocol-download-link" href="./assets/protocols/hope-lab-07-hydrolytic-enzyme-screening-protease-pectinase-cellulase-amylase-reference.pdf" download><span class="protocol-pdf-icon" aria-hidden="true"><svg viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 1.5h9l5 5V23a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 23V3A1.5 1.5 0 0 1 5.5 1.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 1.8V7h5" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 14.3h11M6.5 17.2h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><text x="12" y="22" text-anchor="middle" font-size="5.2" font-weight="800" fill="currentColor">PDF</text></svg></span>Download hydrolytic enzyme screening reference (PDF)</a>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section class="section research-infrastructure-section" id="research-infrastructure" aria-labelledby="infrastructure-heading">
-  <div class="site-shell">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">RESEARCH METHODS &amp; FACILITIES</p>
-        <h2 id="infrastructure-heading">Molecular, Biochemical &amp; Analytical Methods</h2>
+        <article class="research-infrastructure-card">
+          <span class="research-infrastructure-label">Genomics, metabolomics &amp; bioinformatics</span>
+          <h3>Sequencing, Metabolomics &amp; Computational Analysis</h3>
+          <p>HOPE Lab integrates wet-lab sample preparation with high-throughput omics through established analytical partnerships for 16S rRNA gene amplicon sequencing, microbial whole-genome sequencing (WGS), and GC-MS-based metabolite profiling.</p>
+          <p>In-house computational workflows span study design, sequence denoising and microbiome profiling using QIIME 2 and DADA2, <em>de novo</em> genome assembly, functional and biosynthetic gene cluster annotation, comparative genomics, molecular docking and molecular dynamics (MD) simulations.</p>
+        </article>
       </div>
     </div>
+  </section>
 
-    <p class="research-infrastructure-intro">Research at HOPE Lab combines experimental microbiology and biochemistry with molecular and analytical approaches. Routine laboratory investigations are supported by HOPE Lab’s own laboratory equipment and established experimental workflows. These are complemented by shared departmental research infrastructure, including facilities available through the Central Research Excellence (CRE) facility, and by collaborative platforms for selected specialized analyses.</p>
+  <section class="section" id="protocol-questions" aria-labelledby="questions-heading">
+    <div class="site-shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">USING THESE REFERENCES</p>
+          <h2 id="questions-heading">Questions about these references</h2>
+        </div>
+      </div>
 
-    <div class="research-infrastructure-grid">
-      <article class="research-infrastructure-card">
-        <span class="research-infrastructure-label">In-laboratory research</span>
-        <h3>Experimental Microbiology &amp; Biochemistry</h3>
-        <p>HOPE Lab’s in-house laboratory work includes routine microbial culture and isolation, cultivation-based characterization, sample preparation, biochemical assays and enzyme screening. Laboratory equipment and established workflows support experimental studies of microbial properties, functional biomolecules and biologically relevant activities.</p>
-        <p>These activities form the experimental basis for research on microbial metabolism, probiotics, bioactive products and other aspects of microbial biochemistry.</p>
-      </article>
+      <div class="protocol-faq">
+        <details>
+          <summary>Are these protocols complete standard operating procedures?</summary>
+          <p>No. They are method and standards references retained for student use in research and training. Operational culture conditions and laboratory procedures are governed by institutionally approved standard operating procedures.</p>
+        </details>
+        <details>
+          <summary>Do these references reproduce CLSI breakpoint tables?</summary>
+          <p>No. The antimicrobial susceptibility testing reference introduces disk-diffusion and dilution-based AST, organism-specific interpretive criteria and reference quality controls, but it does not reproduce proprietary breakpoint tables or provide an executable AST procedure. The current CLSI standard should be consulted for interpretation.</p>
+        </details>
+        <details>
+          <summary>Can I use these methods in my own research?</summary>
+          <p>The documents are shared here for convenient access by HOPE Lab members and students. The protocols may have been adapted to specific organisms, samples, instruments and experimental objectives, and their suitability and reproducibility under different conditions have not necessarily been established. Researchers using these materials outside HOPE Lab should independently assess and validate the methods and assume responsibility for their application and interpretation.</p>
+        </details>
+        <details>
+          <summary>How can I ask about a method, training or collaboration?</summary>
+          <p>Write to <a href="mailto:hopelab.science@gmail.com">hopelab.science@gmail.com</a> with a short description of the method or research question you have in mind. Prospective students and collaborators are welcome to get in touch — see also <a href="./people.html#prospective-students">opportunities for prospective students</a>.</p>
+        </details>
+      </div>
 
-      <article class="research-infrastructure-card">
-        <span class="research-infrastructure-label">Shared departmental infrastructure</span>
-        <h3>Molecular, Cellular &amp; Analytical Methods</h3>
-        <p>Depending on project requirements, molecular and cellular analyses may incorporate polymerase chain reaction (PCR), reverse-transcription PCR (RT-PCR), real-time quantitative PCR (qPCR/RT-qPCR), flow cytometry, fluorescence microscopy and gel documentation. Access to these methods is supported through relevant departmental facilities, including the CRE facility.</p>
-        <p>Shared analytical infrastructure also supports selected spectrophotometric and microplate-based absorbance or fluorescence measurements, enzyme activity assays, spectrofluorometry and high-performance liquid chromatography (HPLC).</p>
-      </article>
-
-      <article class="research-infrastructure-card">
-        <span class="research-infrastructure-label">Collaborative and specialized analysis</span>
-        <h3>Genomics &amp; Specialized Analytical Workflows</h3>
-        <p>Selected research projects incorporate 16S rRNA gene amplicon sequencing, microbial whole-genome sequencing and gas chromatography–mass spectrometry (GC-MS)-based metabolite profiling through established research collaborations and specialized analytical platforms.</p>
-        <p>HOPE Lab contributes to study design, sample and workflow coordination, bioinformatic processing, genome annotation, functional analysis and the biological interpretation of resulting data.</p>
-      </article>
-    </div>
-
-  </div>
-</section>
-
-<section class="section" id="protocol-questions" aria-labelledby="questions-heading">
-  <div class="site-shell">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">USING THESE REFERENCES</p>
-        <h2 id="questions-heading">Questions about these references</h2>
+      <div class="protocol-cta">
+        <p>Our method base supports research on functional biomolecules, One Health, multi-omics and microbial ecology. Read how these approaches are applied in the laboratory, or get in touch about training and collaboration.</p>
+        <a class="protocol-cta-link" href="./contact.html">Contact HOPE Lab <span aria-hidden="true">→</span></a>
       </div>
     </div>
-
-    <div class="protocol-faq">
-      <details>
-        <summary>Are these protocols complete standard operating procedures?</summary>
-        <p>No. They are method and standards references retained for student use in research and training. Operational culture conditions and laboratory procedures are governed by institutionally approved standard operating procedures.</p>
-      </details>
-      <details>
-        <summary>Do these references reproduce CLSI breakpoint tables?</summary>
-        <p>No. The antimicrobial susceptibility testing reference introduces disk-diffusion and dilution-based AST, organism-specific interpretive criteria and reference quality controls, but it does not reproduce proprietary breakpoint tables or provide an executable AST procedure. The current CLSI standard should be consulted for interpretation.</p>
-      </details>
-      <details>
-        <summary>Can I use these methods in my own research?</summary>
-        <p>The documents are shared here for convenient access by HOPE Lab members and students. The protocols may have been adapted to specific organisms, samples, instruments and experimental objectives, and their suitability and reproducibility under different conditions have not necessarily been established. Researchers using these materials outside HOPE Lab should independently assess and validate the methods and assume responsibility for their application and interpretation.</p>
-      </details>
-      <details>
-        <summary>How can I ask about a method, training or collaboration?</summary>
-        <p>Write to <a href="mailto:hopelab.science@gmail.com">hopelab.science@gmail.com</a> with a short description of the method or research question you have in mind. Prospective students and collaborators are welcome to get in touch — see also <a href="./people.html#prospective-students">opportunities for prospective students</a>.</p>
-      </details>
-    </div>
-
-    <div class="protocol-cta">
-      <p>Our method base supports research on functional biomolecules, One Health, multi-omics and microbial ecology. Read how these approaches are applied in the laboratory, or get in touch about training and collaboration.</p>
-      <a class="protocol-cta-link" href="./contact.html">Contact HOPE Lab <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
-
+  </section>
 </main>
 
 <footer class="site-footer">
